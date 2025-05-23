@@ -26,6 +26,7 @@
 
 Архитектура сервиса:
 - [Диаграмма классов](https://drive.google.com/file/d/15oZZyvxKRYgACi3klJ_gnNiLr2ivfiGG/view)
+- [Диаграмма компонентов](https://drive.google.com/file/d/1eX3pPeD8vlzPIsnSC3kDJZ2CliBMHjtm/view?usp=sharing)
 - [Диаграмму деятельности (Activity Diagram)](ссылка_на_документ)
 - Ссылка на Swagger 
 
