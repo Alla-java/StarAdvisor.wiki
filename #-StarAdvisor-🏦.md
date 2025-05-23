@@ -13,10 +13,14 @@
 - **Frontend**: Mobile App (Android/iOS), Web (React, SmartGWT)
 
 ## 👥 Команда разработчиков
-- **Алла** – Backend Developer (ORM, EclipseLink, MySQL)
-- **Другие участники** – можно добавить позже
+- **Кирилл Яковлев** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
+- **Алла Зацепина** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
+- **Игорь Канашкин** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
+- **Дмитрий Гаврилин** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
 
 ## 📄 Документы и ссылки
-- [Техническая документация](ссылка_на_документ)
+- [Проектная документация](ссылка_на_документ)
 - [Архитектура сервиса](ссылка_на_документ)
+- Ссылка на Swagger 
+- Требования для развертывания приложения (ссылка_на_документ)
 - [Текущий статус задач (GitHub Projects)](ссылка_на_документ)
