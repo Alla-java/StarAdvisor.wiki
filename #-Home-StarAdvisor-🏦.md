@@ -14,7 +14,7 @@
 ## 👥 Команда разработчиков
 - **Кирилл Яковлев** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
 - **Алла Зацепина** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
-- **Игорь Канашкин** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
+- **Игорь Канашник** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
 - **Дмитрий Гаврилин** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
 
 ## 📄 Документы и ссылки
