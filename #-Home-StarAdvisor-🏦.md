@@ -20,13 +20,13 @@
 ## 📄 Документы и ссылки
 - [Руководство по работе с задачами в Github Projects](https://github.com/Alla-java/StarAdvisor/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-%D1%81-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%D0%BC%D0%B8-%D0%B2-GitHub-Projects)
 - [Требований в формате «User Story + Нефункциональные требования к проекту](ссылка_на_документ)
-- [Таблица отслеживания статуса реализации требования](ссылка_на_документ)
-- [Текущий статус задач (GitHub Projects)](ссылка_на_документ)
+- Таблица отслеживания статуса реализации требования(ссылка_на_документ)
+- [Текущий статус задач (GitHub Projects)](https://github.com/users/Alla-java/projects/2/views/1)
 - Требования для развертывания приложения (ссылка_на_документ)
 
 Архитектура сервиса:
 - [Диаграмма классов](https://drive.google.com/file/d/15oZZyvxKRYgACi3klJ_gnNiLr2ivfiGG/view)
-- [Диаграмма компонентов](https://drive.google.com/file/d/1eX3pPeD8vlzPIsnSC3kDJZ2CliBMHjtm/view?usp=sharing)
-- [Диаграмму деятельности (Activity Diagram)](ссылка_на_документ)
+- Диаграмма компонентов(https://drive.google.com/file/d/1eX3pPeD8vlzPIsnSC3kDJZ2CliBMHjtm/view?usp=sharing)
+- Диаграмму деятельности (Activity Diagram)(ссылка_на_документ)
 - Ссылка на Swagger 
 
