@@ -12,10 +12,10 @@
 - **Frontend**: Mobile App (Android/iOS), Web (React, SmartGWT)
 
 ## 👥 Команда разработчиков
-- **Кирилл Яковлев** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
-- **Алла Зацепина** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
-- **Игорь Канашник** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
-- **Дмитрий Гаврилин** – Backend Developer (ORM, Maven, MySQL, PostgreeSQL)
+- **Кирилл Яковлев** – Backend Developer (Spring Boot, ORM, Maven, PostgreeSQL)
+- **Алла Зацепина** – Backend Developer (Spring Boot, ORM, Maven, PostgreeSQL)
+- **Игорь Канашник** – Backend Developer (Spring Boot, ORM, Maven, PostgreeSQL)
+- **Дмитрий Гаврилин** – Backend Developer (Spring Boot, ORM, Maven, PostgreeSQL)
 
 ## 📄 Документы и ссылки
 - [Руководство по работе с задачами в Github Projects](https://github.com/Alla-java/StarAdvisor/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-%D1%81-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%D0%BC%D0%B8-%D0%B2-GitHub-Projects)
