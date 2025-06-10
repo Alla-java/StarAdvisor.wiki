@@ -9,7 +9,7 @@
 ## 🛠️ Технологический стек
 - **Backend**: Java, Spring Boot, Hibernate, REST API
 - **Database**: PostgreeSQL
-- **Frontend**: Mobile App (Android/iOS), Web (React, SmartGWT)
+
 
 ## 👥 Команда разработчиков
 - **Кирилл Яковлев** – Backend Developer (Spring Boot, ORM, Maven, PostgreeSQL)
