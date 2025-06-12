@@ -26,6 +26,7 @@
 - [Требования для развертывания приложения](https://github.com/Alla-java/StarAdvisor/wiki/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B7%D0%B2%D1%91%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
 
 Архитектура сервиса:
+- [Диаграмма вариантов использования]()
 - [Диаграмма классов](https://drive.google.com/drive/folders/1-HhlOuFdnKZAidyJpwid3dPzUlUkuv8Y?usp=sharing)
 - [Диаграмма компонентов](https://drive.google.com/file/d/1eX3pPeD8vlzPIsnSC3kDJZ2CliBMHjtm/view?usp=sharing)
 - Диаграмму деятельности (Activity Diagram)(ссылка_на_документ)
