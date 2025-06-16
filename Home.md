@@ -29,5 +29,5 @@
 - [Диаграмма вариантов использования](https://drive.google.com/file/d/1l3zvlSLSLKb2yvyRMzo1vnrk0kUTtrKV/view?usp=sharing)
 - [Диаграмма классов](https://drive.google.com/drive/folders/1-HhlOuFdnKZAidyJpwid3dPzUlUkuv8Y?usp=sharing)
 - [Диаграмма компонентов](https://drive.google.com/file/d/1lH6akWxi3QfQNvxIyTAHtFCQ3xs6qpw_/view?usp=sharing)
-- [Диаграмму деятельности (Activity Diagram)](https://drive.google.com/drive/folders/1oqY5r7X9J8k-9qvGDwr4-CLrN27CjAOX?usp=sharing)
+- [Диаграмма деятельности (Activity Diagram)](https://drive.google.com/drive/folders/1oqY5r7X9J8k-9qvGDwr4-CLrN27CjAOX?usp=sharing)
 - [Ссылка на Swagger](https://github.com/Alla-java/StarAdvisor/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-REST-API-(Swagger))
